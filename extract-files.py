@@ -102,7 +102,10 @@ blob_fixups: blob_fixups_user_type = {
         # decoders themselves are reached through IComponentStore/default1, and
         # the encoder through IComponentStore/dolby, both declared by
         # device/xiaomi/sm8550-common-dolby.
-        .regex_replace('.+media_codecs_(dolby_audio|google_audio|google_c2|google_telephony|vendor_audio).+\n', '')
+        .regex_replace('.+media_codecs_(dolby_audio|google_audio|google_c2|google_telephony|mi_c2_audio|vendor_audio).+\n', '')
+        # The fuxi XML already declares this encoder. The product supplies
+        # its declaration through media_codecs_fuxi_dolby_vision.xml.
+        .regex_replace(r'(?ms)^[ \t]*<MediaCodec name="c2\.dolby\.encoder\.hevc"[^>]*>.*?</MediaCodec>[^\S\n]*\n', '')
         .regex_replace(
             r'(?m)^([ \t]*)<Include href="media_codecs_c2_audio\.xml"[ \t]*/>[ \t]*$',
             r'\1<Include href="media_codecs_c2_audio.xml" />\n'
@@ -119,6 +122,9 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/etc/init/hw/init.batterysecret.rc': blob_fixup()
         .regex_replace('group system system wakelock', 'group system system usb wakelock'),
+    # kalama has no SLPI (sensors run on the ADSP); the write waits 60s and fails
+    'vendor/etc/init/init.vendor.sensors.rc': blob_fixup()
+        .regex_replace('.*boot_slpi.*\n', ''),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

@@ -4,3 +4,6 @@ media.stagefright.audio.deep=true
 
 # Bluetooth
 bluetooth.device_id.vendor_id=0x001D
+bluetooth.profile.bap.unicast.server.enabled=true
+bluetooth.profile.tbs.server.enabled=true
+bluetooth.profile.vc.server.enabled=true

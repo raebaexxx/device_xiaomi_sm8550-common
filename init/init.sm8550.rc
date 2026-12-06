@@ -193,8 +193,10 @@ on post-fs-data
     # Thermal
     mkdir /data/vendor/thermal 0771 root system
     mkdir /data/vendor/thermal/config 0771 root system
-    chown root system /data/vendor/thermal /data/vendor/thermal/config
-    chmod 0771 /data/vendor/thermal /data/vendor/thermal/config
+    chown root system /data/vendor/thermal
+    chown root system /data/vendor/thermal/config
+    chmod 0771 /data/vendor/thermal
+    chmod 0771 /data/vendor/thermal/config
     restorecon_recursive /data/vendor/thermal
 
     # add torch node for cit && mmi

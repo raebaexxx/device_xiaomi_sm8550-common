@@ -177,7 +177,6 @@ odm/etc/vintf/manifest/vendor.qti.camera.postproc-impl.xml
 odm/etc/vintf/manifest/vendor.qti.camera.provider.xml
 vendor/etc/camera/placeholder_camera.txt
 vendor/etc/init/init.hwinfo.rc
-vendor/etc/init/qvrd_vndr.rc
 vendor/etc/permissions/camera_extensions.xml
 vendor/etc/seccomp_policy/qvr@2.0.policy
 vendor/framework/androidx.camera.extensions.impl.jar
@@ -451,7 +450,6 @@ vendor/bin/xtra-daemon
 vendor/bin/xtwifi-client
 vendor/etc/init/init.vendor.ins.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/init/vendor.qsap.location.rc
 vendor/etc/init/vendor.qsap.qapeservice.rc
 vendor/etc/seccomp_policy/gnss@2.0-base.policy
 vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy

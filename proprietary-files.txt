@@ -934,7 +934,7 @@ system_ext/etc/qspa/qspa_default.rc
 
 # RIL (Esim hooking) - from fuxi OS2.0.200.7.VMCCNXM
 system_ext/framework/mirilhook.jar|1eef4d279b1180ae5ea4095a20ebd18891a9dae5
-system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk|cdbd5157e63394d1ce96630f88de5186f9d821d9
+system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk|d26f1d07b7fa50f838feb323833926a27254dd3f
 
 # RIL
 system_ext/app/QtiTelephonyService/QtiTelephonyService.apk

@@ -49,3 +49,8 @@
 /sys/{class,devices/virtual}/thermal/thermal_message/torch_real_level u:object_r:sys_thermal_torch_real_level:s0
 /sys/{class,devices/virtual}/thermal/thermal_message/wifi_limit u:object_r:sys_thermal_wifi_limit:s0
 /vendor/bin/hw/vendor\.xiaomi\.hardware\.micharge@1\.0-service u:object_r:hal_micharge_default_exec:s0
+
+# Hardware info
+/vendor/bin/hwinfo u:object_r:hwinfo_exec:s0
+/sys/kernel/hardware_info_to_dump/hardw_info u:object_r:vendor_sysfs_hardwareinfo:s0
+/dev/block/by-name/blackbox u:object_r:blackbox_block_device:s0

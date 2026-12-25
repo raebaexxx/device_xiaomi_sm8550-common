@@ -1283,25 +1283,6 @@ vendor/bin/ims-dataservice-daemon
 vendor/lib/lib-imsdcservice.so
 vendor/lib64/lib-imsdcservice.so
 
-# QESDK
-vendor/bin/qesdk-manager
-vendor/etc/init/qesdk-manager.rc
-vendor/etc/seccomp_policy/qesdk.policy
-vendor/etc/vintf/manifest/vendor.qti.qesdhal@1.3-service.xml
-vendor/lib/libqesdk2_0.so
-vendor/lib/libqesdk_manager.so
-vendor/lib/libqti-qesdk-secure.so
-vendor/lib/vendor.qti.qesdsys-V3-ndk.so
-vendor/lib64/libqesdk2_0.so
-vendor/lib64/libqesdk_manager.so
-vendor/lib64/libqti-qesdk-secure.so
-vendor/lib64/vendor.qti.qesdsys-V3-ndk.so
-vendor/lib64/vendor.qti.qesdhal@1.0.so
-vendor/lib64/vendor.qti.qesdhal@1.1.so
-vendor/lib64/vendor.qti.qesdhal@1.2.so
-vendor/lib64/vendor.qti.qesdhal@1.3.so
-vendor/lib64/vendor.qti.qesdhal@1.3-impl.so
-
 # SSR
 vendor/bin/ssr_setup
 vendor/bin/subsystem_ramdump
